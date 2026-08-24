@@ -1,4 +1,4 @@
-# Welcome to your Lovable project
+# Welcome to Velocity Project limited
 
 ## Project info
 
